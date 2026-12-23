@@ -136,23 +136,6 @@
     @apply mt-auto;
   }
 
-  .privacy-card {
-    @apply rounded-[11px] border border-[#e8f1ed] px-[13px] py-[15px];
-    background: linear-gradient(150deg, #f8fcfa, #f4faf7);
-  }
-
-  .privacy-icon {
-    @apply mb-3 grid h-[31px] w-[31px] place-items-center rounded-[9px] bg-[#e3f5ed] text-brand;
-  }
-
-  .privacy-card strong {
-    @apply mb-[5px] block text-[11px] font-bold;
-  }
-
-  .privacy-card p {
-    @apply m-0 text-[10px] leading-[1.55] text-[#899496];
-  }
-
   .sidebar-version {
     @apply mb-0 ml-[3px] mt-[18px] block text-[10px] text-[#a5aebb];
   }
@@ -163,14 +146,6 @@
 
   .topbar {
     @apply flex h-[70px] items-center justify-between border-b border-[#edf0f5] bg-white px-[42px];
-  }
-
-  .breadcrumb {
-    @apply text-[12px] text-[#9aa4b3];
-  }
-
-  .breadcrumb span {
-    @apply px-[9px] text-[#c4cad2];
   }
 
   .topbar-right {
@@ -953,7 +928,6 @@
 
   .brand-copy,
   .sidebar-caption,
-  .privacy-card,
   .sidebar-version {
     @apply hidden;
   }
@@ -1030,10 +1004,6 @@
 
   .topbar {
     @apply h-[45px] px-4;
-  }
-
-  .breadcrumb {
-    @apply text-[10px];
   }
 
   .topbar-right {

@@ -991,18 +991,12 @@ export default function App() {
           <a className={`nav-link ${activeSection === "#reports" ? "active" : ""}`} href="#reports" aria-current={activeSection === "#reports" ? "location" : undefined}><Icon name="chart" /> Oylik hisobot</a>
         </nav>
         <div className="sidebar-bottom">
-          <div className="privacy-card">
-            <span className="privacy-icon"><Icon name="wallet" size={18} /></span>
-            <strong>Hisobingiz himoyalangan</strong>
-            <p>Yozuvlar hisobingizga tegishli SQLite bazasida saqlanadi.</p>
-          </div>
           <span className="sidebar-version">Hisobchi · 1.0</span>
         </div>
       </aside>
 
       <main className="main-content" id="overview" tabIndex="-1">
         <header className="topbar">
-          <div className="breadcrumb">Bosh sahifa <span>/</span> Dashboard</div>
           <div className="topbar-right">
             <span className="today-date"><Icon name="calendar" size={16} /> {formatDate(localDateString())}</span>
             <div className="user-controls">
