@@ -193,10 +193,6 @@
     @apply max-w-[180px] overflow-hidden text-ellipsis whitespace-nowrap text-[11px] font-semibold text-ink;
   }
 
-  .user-email {
-    @apply max-w-[220px] overflow-hidden text-ellipsis whitespace-nowrap text-[11px] text-[#788599];
-  }
-
   .logout-button {
     @apply min-h-10 rounded-[7px] border border-[#e6eaf0] bg-white px-3 text-[10px] font-bold text-[#657185];
     transition: background-color .18s ease, color .18s ease, border-color .18s ease;
@@ -1044,8 +1040,7 @@
     @apply gap-0;
   }
 
-  .today-date,
-  .user-email {
+  .today-date {
     @apply hidden;
   }
 

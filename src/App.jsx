@@ -974,7 +974,7 @@ export default function App() {
     );
   }
 
-  const profileName = user.displayName?.trim() || user.email.split("@")[0];
+  const profileName = user.displayName?.trim() || "Foydalanuvchi";
 
   return (
     <div className="app-shell">
@@ -1007,7 +1007,6 @@ export default function App() {
             <span className="today-date"><Icon name="calendar" size={16} /> {formatDate(localDateString())}</span>
             <div className="user-controls">
               <span className="user-name">{profileName}</span>
-              <span className="user-email">{user.email}</span>
               <span className="user-avatar" aria-label={profileName}>
                 {profileName.slice(0, 1).toUpperCase()}
               </span>
