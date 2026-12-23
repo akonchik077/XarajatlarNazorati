@@ -145,7 +145,7 @@
   }
 
   .topbar {
-    @apply flex h-[70px] items-center justify-between border-b border-[#edf0f5] bg-white px-[42px];
+    @apply flex h-[70px] items-center justify-end border-b border-[#edf0f5] bg-white px-[42px];
   }
 
   .topbar-right {
@@ -169,7 +169,7 @@
   }
 
   .logout-button {
-    @apply min-h-10 rounded-[7px] border border-[#e6eaf0] bg-white px-3 text-[10px] font-bold text-[#657185];
+    @apply min-h-10 rounded-[7px] border border-[#c62838] bg-[#c62838] px-3 text-[10px] font-bold text-white;
     transition: background-color .18s ease, color .18s ease, border-color .18s ease;
   }
 
@@ -805,6 +805,10 @@
 
   .nav-link:hover svg {
     transform: translateX(2px);
+  }
+
+  .logout-button:hover:not(:disabled) {
+    @apply border-[#a91f2d] bg-[#a91f2d];
   }
 
   .button:hover {
